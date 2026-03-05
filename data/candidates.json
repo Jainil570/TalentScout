@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "phone": "0000000000",
+    "experience": "3",
+    "desired_role": "Software Engineer",
+    "location": "Demo City",
+    "tech_stack": [
+      "Python",
+      "Django",
+      "React"
+    ],
+    "questions_generated": [
+      "### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python. Provide examples of each and discuss the implications of their mutability.\n2.  [Intermediate] Describe the Global Interpreter Lock (GIL) in Python. What problem does it solve, and what are its implications for multi-threaded programming? How can you work around it for CPU-bound tasks?\n3.  [Intermediate] Discuss the concept of decorators in Python. How do they work, and what are common use cases for them? Provide a simple example.\n4.  [Advanced] Explain the purpose and usage of metaclasses in Python. When would you consider using a metaclass over a class decorator or inheritance?\n\n### Django\n1.  [Basic] Explain the Model-View-Template (MVT) architecture in Django. How does it differ from the traditional MVC pattern, and what role does each component play?\n2.  [Intermediate] Describe how Django's ORM works. How would you optimize a query to avoid N+1 issues and improve database performance in a complex application?\n3.  [Intermediate] Discuss Django's authentication and authorization system. How would you implement custom user profiles or permissions beyond the built-in features?\n4.  [Advanced] Explain Django's middleware system. Provide an example of a custom middleware you might implement and describe its purpose and placement in the middleware stack.\n\n### React\n1.  [Basic] Explain the difference between state and props in React. When would you use one over the other, and how do they impact component re-rendering?\n2.  [Intermediate] Describe the Virtual DOM in React. How does it contribute to performance, and what is the reconciliation process?\n3.  [Intermediate] What are React Hooks? Explain the purpose of `useState` and `useEffect`, and discuss common pitfalls or best practices when using `useEffect`.\n4.  [Advanced] How do you optimize the performance of a React application? Discuss techniques such as memoization (`React.memo`, `useMemo`, `useCallback`), lazy loading, and code splitting."
+    ]
+  },
+  {
+    "name": "Jainil Patel",
+    "email": "jainilpatel123@gmail.com",
+    "phone": "123456789",
+    "experience": "2",
+    "desired_role": "artificial intelligence",
+    "location": "india",
+    "tech_stack": [
+      "Python",
+      "scikit learn",
+      "tensorflow",
+      "keras",
+      "pytorch",
+      "aws"
+    ],
+    "questions_generated": [
+      "Thank you for providing the list of technologies. I'm ready to proceed with the technical screening. Here are the questions for each claimed proficiency:\n\n### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python, providing examples of each.\n2.  [Intermediate] Describe the purpose and common use cases of decorators in Python. How would you implement a simple decorator?\n3.  [Intermediate] What is the Global Interpreter Lock (GIL) in Python, and how does it affect the performance of multi-threaded applications?\n4.  [Advanced] Discuss different methods for memory management and garbage collection in Python. How would you profile and optimize a memory-intensive Python application?\n\n### scikit learn\n1.  [Basic] When would you use `StandardScaler` versus `MinMaxScaler` for feature scaling, and what are the implications of each?\n2.  [Intermediate] Explain the concept of a `Pipeline` in scikit-learn. What are its benefits, and how does it help prevent data leakage?\n3.  [Intermediate] Describe how you would handle an imbalanced dataset in a classification problem using scikit-learn. What evaluation metrics would you prioritize?\n4.  [Advanced] How would you perform hyperparameter tuning using scikit-learn for a complex model, considering both `GridSearchCV` and `RandomizedSearchCV`? Discuss their trade-offs.\n\n### tensorflow\n1.  [Basic] What is the primary conceptual difference between TensorFlow 1.x's static graph execution and TensorFlow 2.x's eager execution?\n2.  [Intermediate] How would you implement a custom training loop in TensorFlow 2.x, and when might you prefer this over using `model.fit()`?\n3.  [Intermediate] Explain the role of `tf.GradientTape` in TensorFlow 2.x and how it enables automatic differentiation.\n4.  [Advanced] Describe how you would set up and manage distributed training for a large model using TensorFlow, considering strategies like `MirroredStrategy` or `MultiWorkerMirroredStrategy`.\n\n### keras\n1.  [Basic] Explain the difference between the `Sequential` API and the `Functional` API in Keras, and when you would choose one over the other.\n2.  [Intermediate] How can you implement a custom Keras layer? Provide a scenario where this would be necessary.\n3.  [Intermediate] Describe the purpose of Keras Callbacks. Give examples of how you would use them for early stopping, learning rate scheduling, or custom logging.\n4.  [Advanced] How would you integrate a pre-trained model (e.g., from `tf.keras.applications`) into a new Keras model for transfer learning? Discuss fine-tuning strategies.\n\n### pytorch\n1.  [Basic] What is a PyTorch `Tensor`, and how does it differ fundamentally from a NumPy array in the context of deep learning?\n2.  [Intermediate] Explain the concept of `autograd` in PyTorch. How does it track operations and compute gradients?\n3.  [Intermediate] Describe how you would implement a custom `Dataset` and `DataLoader` in PyTorch for loading and batching a complex dataset.\n4.  [Advanced] How would you set up a distributed training environment for a PyTorch model across multiple GPUs or machines? Discuss the role of `torch.distributed`.\n\n### aws\n1.  [Basic] What are the primary use cases for Amazon S3, Amazon EC2, and AWS Lambda?\n2.  [Intermediate] Explain the difference between an AWS Security Group and a Network Access Control List (NACL). When would you use each?\n3.  [Intermediate] Describe a scenario where you would choose to use Amazon RDS over deploying a database on an EC2 instance.\n4.  [Advanced] Design a serverless architecture on AWS for a real-time data processing pipeline that ingests data, processes it, and stores the results. Specify the AWS services you would use at each stage."
+    ]
+  },
+  {
+    "name": "Jainil Patel",
+    "email": "jainilpatel123@gmail.com",
+    "phone": "123456789",
+    "experience": "2",
+    "desired_role": "artificial intelligence",
+    "location": "india",
+    "tech_stack": [
+      "Python",
+      "scikit learn",
+      "tensorflow",
+      "keras",
+      "pytorch",
+      "aws"
+    ],
+    "questions_generated": [
+      "Thank you for providing the list of technologies. I'm ready to proceed with the technical screening. Here are the questions for each claimed proficiency:\n\n### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python, providing examples of each.\n2.  [Intermediate] Describe the purpose and common use cases of decorators in Python. How would you implement a simple decorator?\n3.  [Intermediate] What is the Global Interpreter Lock (GIL) in Python, and how does it affect the performance of multi-threaded applications?\n4.  [Advanced] Discuss different methods for memory management and garbage collection in Python. How would you profile and optimize a memory-intensive Python application?\n\n### scikit learn\n1.  [Basic] When would you use `StandardScaler` versus `MinMaxScaler` for feature scaling, and what are the implications of each?\n2.  [Intermediate] Explain the concept of a `Pipeline` in scikit-learn. What are its benefits, and how does it help prevent data leakage?\n3.  [Intermediate] Describe how you would handle an imbalanced dataset in a classification problem using scikit-learn. What evaluation metrics would you prioritize?\n4.  [Advanced] How would you perform hyperparameter tuning using scikit-learn for a complex model, considering both `GridSearchCV` and `RandomizedSearchCV`? Discuss their trade-offs.\n\n### tensorflow\n1.  [Basic] What is the primary conceptual difference between TensorFlow 1.x's static graph execution and TensorFlow 2.x's eager execution?\n2.  [Intermediate] How would you implement a custom training loop in TensorFlow 2.x, and when might you prefer this over using `model.fit()`?\n3.  [Intermediate] Explain the role of `tf.GradientTape` in TensorFlow 2.x and how it enables automatic differentiation.\n4.  [Advanced] Describe how you would set up and manage distributed training for a large model using TensorFlow, considering strategies like `MirroredStrategy` or `MultiWorkerMirroredStrategy`.\n\n### keras\n1.  [Basic] Explain the difference between the `Sequential` API and the `Functional` API in Keras, and when you would choose one over the other.\n2.  [Intermediate] How can you implement a custom Keras layer? Provide a scenario where this would be necessary.\n3.  [Intermediate] Describe the purpose of Keras Callbacks. Give examples of how you would use them for early stopping, learning rate scheduling, or custom logging.\n4.  [Advanced] How would you integrate a pre-trained model (e.g., from `tf.keras.applications`) into a new Keras model for transfer learning? Discuss fine-tuning strategies.\n\n### pytorch\n1.  [Basic] What is a PyTorch `Tensor`, and how does it differ fundamentally from a NumPy array in the context of deep learning?\n2.  [Intermediate] Explain the concept of `autograd` in PyTorch. How does it track operations and compute gradients?\n3.  [Intermediate] Describe how you would implement a custom `Dataset` and `DataLoader` in PyTorch for loading and batching a complex dataset.\n4.  [Advanced] How would you set up a distributed training environment for a PyTorch model across multiple GPUs or machines? Discuss the role of `torch.distributed`.\n\n### aws\n1.  [Basic] What are the primary use cases for Amazon S3, Amazon EC2, and AWS Lambda?\n2.  [Intermediate] Explain the difference between an AWS Security Group and a Network Access Control List (NACL). When would you use each?\n3.  [Intermediate] Describe a scenario where you would choose to use Amazon RDS over deploying a database on an EC2 instance.\n4.  [Advanced] Design a serverless architecture on AWS for a real-time data processing pipeline that ingests data, processes it, and stores the results. Specify the AWS services you would use at each stage."
+    ]
+  },
+  {
+    "name": "Jainil Patel",
+    "email": "jainil123@gmail.com",
+    "phone": "123456789",
+    "experience": "8",
+    "desired_role": "artificial intelligence",
+    "location": "india",
+    "tech_stack": [
+      "python"
+    ],
+    "questions_generated": [
+      "### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python, providing examples of each.\n2.  [Intermediate] Describe the purpose and common use cases for Python decorators. How would you implement a simple decorator?\n3.  [Intermediate] How does Python's Global Interpreter Lock (GIL) impact multithreaded applications, and what alternatives or strategies can be used for CPU-bound concurrent tasks?\n4.  [Advanced] Explain the concept of metaclasses in Python. Provide a scenario where using a metaclass would be more appropriate than a class decorator or inheritance.\n5.  [Advanced] Discuss Python's memory management model, including reference counting and garbage collection. What are weak references and when would you use them?"
+    ]
+  },
+  {
+    "name": "Jainil Patel",
+    "email": "jainil123@gmail.com",
+    "phone": "123456789",
+    "experience": "8",
+    "desired_role": "artificial intelligence",
+    "location": "india",
+    "tech_stack": [
+      "python"
+    ],
+    "questions_generated": [
+      "### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python, providing examples of each.\n2.  [Intermediate] Describe the purpose and common use cases for Python decorators. How would you implement a simple decorator?\n3.  [Intermediate] How does Python's Global Interpreter Lock (GIL) impact multithreaded applications, and what alternatives or strategies can be used for CPU-bound concurrent tasks?\n4.  [Advanced] Explain the concept of metaclasses in Python. Provide a scenario where using a metaclass would be more appropriate than a class decorator or inheritance.\n5.  [Advanced] Discuss Python's memory management model, including reference counting and garbage collection. What are weak references and when would you use them?"
+    ]
+  },
+  {
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "phone": "0000000000",
+    "experience": "3",
+    "desired_role": "Software Engineer",
+    "location": "Demo City",
+    "tech_stack": [
+      "python"
+    ],
+    "questions_generated": [
+      "### Python\n1.  [Basic] Explain the difference between mutable and immutable data types in Python. Provide examples of each and discuss the implications of their mutability.\n2.  [Intermediate] Describe the purpose of decorators in Python. Provide a simple example demonstrating how you would implement and use a decorator.\n3.  [Intermediate] How do generators work in Python, and what are their primary benefits over returning a list from a function?\n4.  [Advanced] Discuss the Global Interpreter Lock (GIL) in CPython. Explain its purpose, its impact on multi-threaded Python applications, and common strategies to mitigate its effects.\n5.  [Intermediate] Explain the difference between `*args` and `**kwargs` in function definitions. Provide a scenario where each would be particularly useful."
+    ]
+  }
+]
